@@ -1,0 +1,20 @@
+{
+  "level": "strict",
+  "today": "2026-12-29",
+  "money": true,
+  "prior_records_checked": true,
+  "claims": [
+    {
+      "text": "Switching the backup plan saves money",
+      "counter_evidence_searched": false,
+      "evidence": [
+        {
+          "kind": "blog",
+          "source": "review-blog",
+          "date": "2024-02-10",
+          "supports": true
+        }
+      ]
+    }
+  ]
+}

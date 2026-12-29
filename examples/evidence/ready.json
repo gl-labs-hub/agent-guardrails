@@ -1,0 +1,27 @@
+{
+  "level": "strict",
+  "today": "2026-12-29",
+  "money": true,
+  "costs_stated": true,
+  "prior_records_checked": true,
+  "claims": [
+    {
+      "text": "Switching the backup plan saves money",
+      "counter_evidence_searched": true,
+      "evidence": [
+        {
+          "kind": "vendor",
+          "source": "vendor-price-page",
+          "date": "2026-12-20",
+          "supports": true
+        },
+        {
+          "kind": "account",
+          "source": "current-invoice",
+          "date": "2026-12-01",
+          "supports": true
+        }
+      ]
+    }
+  ]
+}

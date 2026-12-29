@@ -1,0 +1,27 @@
+{
+  "timezone": "UTC",
+  "checks": [
+    {
+      "id": "nightly-report",
+      "kind": "daily_log",
+      "agent": "report-agent",
+      "path": "logs/nightly.md",
+      "due": "22:30",
+      "grace_minutes": 60,
+      "since": "2026-12-27",
+      "failure_markers": [
+        "failed",
+        "aborted",
+        "skipped",
+        "could not"
+      ]
+    },
+    {
+      "id": "rejected-jobs",
+      "kind": "empty_dir",
+      "agent": "worker-agent",
+      "path": "rejected",
+      "suffix": ".json"
+    }
+  ]
+}
